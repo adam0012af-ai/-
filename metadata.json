@@ -1,0 +1,6 @@
+{
+  "name": "موجة — مشغل IPTV",
+  "description": "مشغل IPTV متكامل باللغة العربية يدعم قوائم M3U وXtream Codes ودليل البرامج الإلكتروني EPG وبث HLS عالي الجودة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
